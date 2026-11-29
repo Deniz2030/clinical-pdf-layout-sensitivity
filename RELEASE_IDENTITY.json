@@ -10,9 +10,10 @@
     "author_controlled_code": "MIT",
     "author_controlled_numerical_results": "CC-BY-4.0"
   },
-  "version": "27.3.1",
+  "version": "27.3.2",
   "repository_identifiers": "Assigned by hosting services; not embedded at preparation.",
-  "change_scope": "Release correction: the v27.3 GitHub release was created from an earlier commit. 27.3.1 contains the final documentation (data-access contact, attribution note in DATA_ACCESS.md, link to the restricted-access Zenodo record of the scans). No change to scientific code or numerical files.",
+  "change_scope": "Adds verification/section_4_6/: score-level records, scripts and hashes supporting the Section 4.6 verification results, recovered from the original research checkpoints and checked against this package. No change to scientific code or numerical files outside that folder.",
   "manuscript_note": "The manuscript cites this archive's DOI, so its digest is not embedded here.",
-  "restricted_data_record": "https://doi.org/10.5281/zenodo.24651326"
+  "restricted_data_record": "https://doi.org/10.5281/zenodo.24651326",
+  "concept_doi": "https://doi.org/10.5281/zenodo.24656873"
 }

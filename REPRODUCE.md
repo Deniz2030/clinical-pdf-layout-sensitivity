@@ -37,3 +37,6 @@ Data requests are handled by the first author (see DATA_ACCESS.md). No change to
 
 ## Companion 27.3.1
 Release correction only (see README.md). No change to code or numerical files.
+
+## Companion 27.3.2
+Adds `verification/section_4_6/` (score-level verification records for Section 4.6). The archived scripts in that folder document how the records were produced; they expect the original checkpoint layout and are not a self-contained runnable copy. `SHA256SUMS.txt` in that folder can be checked with `sha256sum -c SHA256SUMS.txt` (Linux) from inside the folder. No change to code or numerical files elsewhere.

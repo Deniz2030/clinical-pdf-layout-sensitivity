@@ -75,4 +75,33 @@ results/layouts/stats_clustered.json,CC-BY-4.0 — author-controlled evaluation 
 results/layouts/stats_real_scans.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
 results/layouts/summary_tables.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
 results/layouts/tune_ocr.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/01_scan_reruns/analyze.py,MIT — author-controlled code/configuration
+verification/section_4_6/01_scan_reruns/environment_current.txt,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+verification/section_4_6/01_scan_reruns/grouped_comparison_16.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/01_scan_reruns/per_run_comparison_92.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/01_scan_reruns/rerun_tesseract.py,MIT — author-controlled code/configuration
+verification/section_4_6/01_scan_reruns/tesseract_summary.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/01_scan_reruns/tesseract_summary.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/02_physical_deskew/skewed_scan_B_deskewed_scores.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/03_tuning/TUNING_SCORER_PROBE.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/03_tuning/archived_tune_ocr.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/03_tuning/full_ocr.py,MIT — author-controlled code/configuration
+verification/section_4_6/03_tuning/full_ocr_verification.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/03_tuning/run.log,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+verification/section_4_6/03_tuning/summarize_full_ocr.py,MIT — author-controlled code/configuration
+verification/section_4_6/03_tuning/tuning_probe.py,MIT — author-controlled code/configuration
+verification/section_4_6/03_tuning/tuning_recomputed.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/03_tuning/tuning_scored_runs_72.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/04_repeat_negative_control/REPEAT_RUN_COMPARISON.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/04_repeat_negative_control/audit.py,MIT — author-controlled code/configuration
+verification/section_4_6/05_independent_parser/INDEPENDENT_SCORE_COMPARISON.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/05_independent_parser/independent_metric.py,MIT — author-controlled code/configuration
+verification/section_4_6/06_metric_tests/METRIC_EDGE_CASE_TESTS.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/06_metric_tests/metric_validation.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verification/section_4_6/PROVENANCE.csv,Factual checksum inventory
+verification/section_4_6/README.md,CC-BY-4.0 for original explanatory text only; retain third-party notices
+verification/section_4_6/RELEASE_NOTE.md,CC-BY-4.0 for original explanatory text only; retain third-party notices
+verification/section_4_6/SHA256SUMS.txt,Factual checksum inventory
+verification/section_4_6/SOURCE_ARCHIVE_SHA256.json,Factual checksum inventory
+verification/section_4_6/source_code/scoring_layouts.py,MIT — author-controlled code/configuration
 verify_candidate.py,MIT — author-controlled code/configuration

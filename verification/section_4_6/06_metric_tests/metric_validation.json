@@ -1,0 +1,25 @@
+{
+  "report_count": 90,
+  "missing_slots_across_layouts": 126,
+  "identical_measurements_within_record": true,
+  "perfect_triplet_count": 90,
+  "extra_measurements": {
+    "triplet_tp": 600,
+    "triplet_fp": 4,
+    "triplet_fn": 0,
+    "triplet_precision": 0.9933774834437086,
+    "triplet_recall": 1.0,
+    "triplet_f1": 0.9966777408637874
+  },
+  "duplicate_measurements": {
+    "triplet_tp": 600,
+    "triplet_fp": 4,
+    "triplet_fn": 0,
+    "triplet_precision": 0.9933774834437086,
+    "triplet_recall": 1.0,
+    "triplet_f1": 0.9966777408637874
+  },
+  "legacy_extra_accuracy": 1.0,
+  "exact_ocr_rows": 78,
+  "angle_equal_rows": 58
+}

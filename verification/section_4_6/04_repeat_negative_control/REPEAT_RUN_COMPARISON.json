@@ -1,0 +1,19 @@
+{
+  "id": "bidmc03_L1",
+  "config": "200 dpi / PSM4 / line removal / eng",
+  "pdf_sha256": "6440c370990583e2bf2b03cb77da8c53bdefef5f1c50c88ba6636b10c02e21a9",
+  "tessdata_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+  "tesseract": "5.5.0",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "repeat_token_exact": true,
+  "checkpoint_text_exact": true,
+  "values_ok": 564,
+  "archived_values_ok": 564,
+  "altered_reference_values_ok": 0,
+  "output_sha256": [
+    "221f407c4dc77e6dfb9761963519ac730826d40ee93d58f805a585a7f8639af3",
+    "221f407c4dc77e6dfb9761963519ac730826d40ee93d58f805a585a7f8639af3"
+  ],
+  "note": "one report, two fresh OCR runs; reference-value negative control limited to this case"
+}
