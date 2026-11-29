@@ -1,0 +1,872 @@
+[
+ {
+  "id": "bidmc01_L2",
+  "record": 1,
+  "layout": "L2",
+  "tab": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  },
+  "txt": {
+   "value_acc": 0.95,
+   "values_ok": 570,
+   "times_found": 150,
+   "readings_exact": 135,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  }
+ },
+ {
+  "id": "bidmc01_L8",
+  "record": 1,
+  "layout": "L8",
+  "tab": {
+   "value_acc": 0.9266666666666666,
+   "values_ok": 556,
+   "times_found": 147,
+   "readings_exact": 117,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  },
+  "txt": {
+   "value_acc": 0.5916666666666667,
+   "values_ok": 355,
+   "times_found": 134,
+   "readings_exact": 15,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  }
+ },
+ {
+  "id": "bidmc01_L9",
+  "record": 1,
+  "layout": "L9",
+  "tab": {
+   "value_acc": 0.06333333333333334,
+   "values_ok": 38,
+   "times_found": 35,
+   "readings_exact": 3,
+   "n_readings": 150,
+   "labels_seen": 45,
+   "labels_exact": 44,
+   "summary_acc": 0.05,
+   "summary_ok": 1,
+   "decimals_ok": 0
+  },
+  "txt": {
+   "value_acc": 0.043333333333333335,
+   "values_ok": 26,
+   "times_found": 23,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 49,
+   "labels_exact": 48,
+   "summary_acc": 0.05,
+   "summary_ok": 1,
+   "decimals_ok": 0
+  }
+ },
+ {
+  "id": "bidmc02_L2",
+  "record": 2,
+  "layout": "L2",
+  "tab": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  },
+  "txt": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  }
+ },
+ {
+  "id": "bidmc02_L8",
+  "record": 2,
+  "layout": "L8",
+  "tab": {
+   "value_acc": 0.9733333333333334,
+   "values_ok": 584,
+   "times_found": 146,
+   "readings_exact": 146,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  },
+  "txt": {
+   "value_acc": 0.7,
+   "values_ok": 420,
+   "times_found": 105,
+   "readings_exact": 105,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  }
+ },
+ {
+  "id": "bidmc02_L9",
+  "record": 2,
+  "layout": "L9",
+  "tab": {
+   "value_acc": 0.045,
+   "values_ok": 27,
+   "times_found": 15,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 4,
+   "labels_exact": 4,
+   "summary_acc": 0.0,
+   "summary_ok": 0,
+   "decimals_ok": 0
+  },
+  "txt": {
+   "value_acc": 0.0,
+   "values_ok": 0,
+   "times_found": 0,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 4,
+   "labels_exact": 4,
+   "summary_acc": 0.0,
+   "summary_ok": 0,
+   "decimals_ok": 0
+  }
+ },
+ {
+  "id": "bidmc03_L2",
+  "record": 3,
+  "layout": "L2",
+  "tab": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  },
+  "txt": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  }
+ },
+ {
+  "id": "bidmc03_L8",
+  "record": 3,
+  "layout": "L8",
+  "tab": {
+   "value_acc": 0.8983333333333333,
+   "values_ok": 539,
+   "times_found": 147,
+   "readings_exact": 110,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  },
+  "txt": {
+   "value_acc": 0.3466666666666667,
+   "values_ok": 208,
+   "times_found": 134,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  }
+ },
+ {
+  "id": "bidmc03_L9",
+  "record": 3,
+  "layout": "L9",
+  "tab": {
+   "value_acc": 0.1,
+   "values_ok": 60,
+   "times_found": 45,
+   "readings_exact": 4,
+   "n_readings": 150,
+   "labels_seen": 49,
+   "labels_exact": 48,
+   "summary_acc": 0.3,
+   "summary_ok": 6,
+   "decimals_ok": 1
+  },
+  "txt": {
+   "value_acc": 0.005,
+   "values_ok": 3,
+   "times_found": 19,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 50,
+   "labels_exact": 49,
+   "summary_acc": 0.3,
+   "summary_ok": 6,
+   "decimals_ok": 1
+  }
+ },
+ {
+  "id": "bidmc04_L2",
+  "record": 4,
+  "layout": "L2",
+  "tab": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  },
+  "txt": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  }
+ },
+ {
+  "id": "bidmc04_L8",
+  "record": 4,
+  "layout": "L8",
+  "tab": {
+   "value_acc": 0.9716666666666667,
+   "values_ok": 583,
+   "times_found": 147,
+   "readings_exact": 142,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  },
+  "txt": {
+   "value_acc": 0.7,
+   "values_ok": 420,
+   "times_found": 120,
+   "readings_exact": 60,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  }
+ },
+ {
+  "id": "bidmc04_L9",
+  "record": 4,
+  "layout": "L9",
+  "tab": {
+   "value_acc": 0.07166666666666667,
+   "values_ok": 43,
+   "times_found": 30,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 50,
+   "labels_exact": 48,
+   "summary_acc": 0.3,
+   "summary_ok": 6,
+   "decimals_ok": 2
+  },
+  "txt": {
+   "value_acc": 0.02666666666666667,
+   "values_ok": 16,
+   "times_found": 16,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 51,
+   "labels_exact": 49,
+   "summary_acc": 0.3,
+   "summary_ok": 6,
+   "decimals_ok": 2
+  }
+ },
+ {
+  "id": "bidmc05_L2",
+  "record": 5,
+  "layout": "L2",
+  "tab": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  },
+  "txt": {
+   "value_acc": 0.95,
+   "values_ok": 570,
+   "times_found": 150,
+   "readings_exact": 135,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  }
+ },
+ {
+  "id": "bidmc05_L8",
+  "record": 5,
+  "layout": "L8",
+  "tab": {
+   "value_acc": 0.935,
+   "values_ok": 561,
+   "times_found": 147,
+   "readings_exact": 123,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.4,
+   "summary_ok": 8,
+   "decimals_ok": 2
+  },
+  "txt": {
+   "value_acc": 0.6683333333333333,
+   "values_ok": 401,
+   "times_found": 105,
+   "readings_exact": 86,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.4,
+   "summary_ok": 8,
+   "decimals_ok": 2
+  }
+ },
+ {
+  "id": "bidmc05_L9",
+  "record": 5,
+  "layout": "L9",
+  "tab": {
+   "value_acc": 0.10666666666666667,
+   "values_ok": 64,
+   "times_found": 40,
+   "readings_exact": 11,
+   "n_readings": 150,
+   "labels_seen": 40,
+   "labels_exact": 40,
+   "summary_acc": 0.15,
+   "summary_ok": 3,
+   "decimals_ok": 0
+  },
+  "txt": {
+   "value_acc": 0.02,
+   "values_ok": 12,
+   "times_found": 21,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 45,
+   "labels_exact": 45,
+   "summary_acc": 0.15,
+   "summary_ok": 3,
+   "decimals_ok": 0
+  }
+ },
+ {
+  "id": "bidmc06_L2",
+  "record": 6,
+  "layout": "L2",
+  "tab": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  },
+  "txt": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  }
+ },
+ {
+  "id": "bidmc06_L8",
+  "record": 6,
+  "layout": "L8",
+  "tab": {
+   "value_acc": 0.975,
+   "values_ok": 585,
+   "times_found": 147,
+   "readings_exact": 144,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  },
+  "txt": {
+   "value_acc": 0.75,
+   "values_ok": 450,
+   "times_found": 120,
+   "readings_exact": 90,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  }
+ },
+ {
+  "id": "bidmc06_L9",
+  "record": 6,
+  "layout": "L9",
+  "tab": {
+   "value_acc": 0.13833333333333334,
+   "values_ok": 83,
+   "times_found": 40,
+   "readings_exact": 11,
+   "n_readings": 150,
+   "labels_seen": 50,
+   "labels_exact": 47,
+   "summary_acc": 0.35,
+   "summary_ok": 7,
+   "decimals_ok": 1
+  },
+  "txt": {
+   "value_acc": 0.025,
+   "values_ok": 15,
+   "times_found": 19,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 51,
+   "labels_exact": 48,
+   "summary_acc": 0.35,
+   "summary_ok": 7,
+   "decimals_ok": 1
+  }
+ },
+ {
+  "id": "bidmc07_L2",
+  "record": 7,
+  "layout": "L2",
+  "tab": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  },
+  "txt": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  }
+ },
+ {
+  "id": "bidmc07_L8",
+  "record": 7,
+  "layout": "L8",
+  "tab": {
+   "value_acc": 0.9783333333333334,
+   "values_ok": 587,
+   "times_found": 147,
+   "readings_exact": 146,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 48,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  },
+  "txt": {
+   "value_acc": 0.775,
+   "values_ok": 465,
+   "times_found": 120,
+   "readings_exact": 105,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 48,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  }
+ },
+ {
+  "id": "bidmc07_L9",
+  "record": 7,
+  "layout": "L9",
+  "tab": {
+   "value_acc": 0.1,
+   "values_ok": 60,
+   "times_found": 25,
+   "readings_exact": 13,
+   "n_readings": 150,
+   "labels_seen": 45,
+   "labels_exact": 43,
+   "summary_acc": 0.05,
+   "summary_ok": 1,
+   "decimals_ok": 0
+  },
+  "txt": {
+   "value_acc": 0.03833333333333333,
+   "values_ok": 23,
+   "times_found": 25,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 48,
+   "labels_exact": 46,
+   "summary_acc": 0.05,
+   "summary_ok": 1,
+   "decimals_ok": 0
+  }
+ },
+ {
+  "id": "bidmc08_L2",
+  "record": 8,
+  "layout": "L2",
+  "tab": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  },
+  "txt": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  }
+ },
+ {
+  "id": "bidmc08_L8",
+  "record": 8,
+  "layout": "L8",
+  "tab": {
+   "value_acc": 0.9633333333333334,
+   "values_ok": 578,
+   "times_found": 145,
+   "readings_exact": 143,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 48,
+   "summary_acc": 0.4,
+   "summary_ok": 8,
+   "decimals_ok": 2
+  },
+  "txt": {
+   "value_acc": 0.55,
+   "values_ok": 330,
+   "times_found": 90,
+   "readings_exact": 60,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 48,
+   "summary_acc": 0.4,
+   "summary_ok": 8,
+   "decimals_ok": 2
+  }
+ },
+ {
+  "id": "bidmc08_L9",
+  "record": 8,
+  "layout": "L9",
+  "tab": {
+   "value_acc": 0.08666666666666667,
+   "values_ok": 52,
+   "times_found": 22,
+   "readings_exact": 10,
+   "n_readings": 150,
+   "labels_seen": 14,
+   "labels_exact": 12,
+   "summary_acc": 0.3,
+   "summary_ok": 6,
+   "decimals_ok": 2
+  },
+  "txt": {
+   "value_acc": 0.0,
+   "values_ok": 0,
+   "times_found": 1,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 53,
+   "labels_exact": 50,
+   "summary_acc": 0.3,
+   "summary_ok": 6,
+   "decimals_ok": 2
+  }
+ },
+ {
+  "id": "bidmc09_L2",
+  "record": 9,
+  "layout": "L2",
+  "tab": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  },
+  "txt": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  }
+ },
+ {
+  "id": "bidmc09_L8",
+  "record": 9,
+  "layout": "L8",
+  "tab": {
+   "value_acc": 0.8833333333333333,
+   "values_ok": 530,
+   "times_found": 147,
+   "readings_exact": 103,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  },
+  "txt": {
+   "value_acc": 0.5216666666666666,
+   "values_ok": 313,
+   "times_found": 134,
+   "readings_exact": 30,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  }
+ },
+ {
+  "id": "bidmc09_L9",
+  "record": 9,
+  "layout": "L9",
+  "tab": {
+   "value_acc": 0.11666666666666667,
+   "values_ok": 70,
+   "times_found": 33,
+   "readings_exact": 10,
+   "n_readings": 150,
+   "labels_seen": 52,
+   "labels_exact": 50,
+   "summary_acc": 0.05,
+   "summary_ok": 1,
+   "decimals_ok": 0
+  },
+  "txt": {
+   "value_acc": 0.015,
+   "values_ok": 9,
+   "times_found": 7,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 52,
+   "labels_exact": 50,
+   "summary_acc": 0.05,
+   "summary_ok": 1,
+   "decimals_ok": 0
+  }
+ },
+ {
+  "id": "bidmc10_L2",
+  "record": 10,
+  "layout": "L2",
+  "tab": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  },
+  "txt": {
+   "value_acc": 1.0,
+   "values_ok": 600,
+   "times_found": 150,
+   "readings_exact": 150,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 54,
+   "summary_acc": 1.0,
+   "summary_ok": 20,
+   "decimals_ok": 8
+  }
+ },
+ {
+  "id": "bidmc10_L8",
+  "record": 10,
+  "layout": "L8",
+  "tab": {
+   "value_acc": 0.955,
+   "values_ok": 573,
+   "times_found": 147,
+   "readings_exact": 134,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  },
+  "txt": {
+   "value_acc": 0.6166666666666667,
+   "values_ok": 370,
+   "times_found": 120,
+   "readings_exact": 41,
+   "n_readings": 150,
+   "labels_seen": 54,
+   "labels_exact": 47,
+   "summary_acc": 0.5,
+   "summary_ok": 10,
+   "decimals_ok": 4
+  }
+ },
+ {
+  "id": "bidmc10_L9",
+  "record": 10,
+  "layout": "L9",
+  "tab": {
+   "value_acc": 0.095,
+   "values_ok": 57,
+   "times_found": 27,
+   "readings_exact": 13,
+   "n_readings": 150,
+   "labels_seen": 51,
+   "labels_exact": 49,
+   "summary_acc": 0.4,
+   "summary_ok": 8,
+   "decimals_ok": 2
+  },
+  "txt": {
+   "value_acc": 0.016666666666666666,
+   "values_ok": 10,
+   "times_found": 16,
+   "readings_exact": 0,
+   "n_readings": 150,
+   "labels_seen": 52,
+   "labels_exact": 50,
+   "summary_acc": 0.4,
+   "summary_ok": 8,
+   "decimals_ok": 2
+  }
+ }
+]

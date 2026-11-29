@@ -1,0 +1,20 @@
+# Environment 1 - everything except Docling (Python 3.13). Versions are those of the published runs.
+pypdf==6.17.0
+pdfminer.six==20260107
+pdfplumber==0.11.10
+camelot-py==1.0.9
+pypdfium2==5.15.2
+pymupdf==2.1
+pytesseract==0.3.13
+rapidocr==3.10.0
+onnxruntime==1.29.0
+opencv-python==5.0.0.93
+numpy==2.5.3
+pillow==13.0.0
+pdf2image==1.17.0
+img2pdf==0.6.3
+python-docx==1.2.0
+matplotlib==3.11.2
+huggingface_hub
+# External programs: Tesseract 5 (the published runs used 5.3.4 with the tessdata_fast eng and tur models in
+# environment/tessdata); Poppler (pdf2image); LibreOffice only to regenerate the documents.

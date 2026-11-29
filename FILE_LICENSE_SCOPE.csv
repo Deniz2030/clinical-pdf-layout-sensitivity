@@ -1,0 +1,79 @@
+path,licence_scope
+.gitignore,MIT — author-controlled code/configuration
+CITATION.cff,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+DATA_ACCESS.md,CC-BY-4.0 for original explanatory text only; retain third-party notices
+FILE_LICENSE_SCOPE.csv,Factual licence inventory
+LICENSE-CODE.txt,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+LICENSE-RESULTS.md,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+LICENSE.md,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+MANIFEST_SHA256.json,Factual checksum inventory
+ORIGINAL_LICENSE_NOTICE.txt,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+README.md,CC-BY-4.0 for original explanatory text only; retain third-party notices
+RELEASE_IDENTITY.json,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+REPRODUCE.md,CC-BY-4.0 for original explanatory text only; retain third-party notices
+THIRD_PARTY_NOTICES.md,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+analysis/HISTORICAL_AGGREGATE_BASELINE_SHA256.json,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+analysis/compare_results_strict.py,MIT — author-controlled code/configuration
+analysis/cp07/ALL_TABLE_OUTPUT_COMPARISON.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+analysis/cp07/FRESH_TEXT_PARSER_COMPARISON.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+analysis/cp07/PYMUPDF_L3_TARGETED_REPLAY.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+analysis/cp07/complete_table_outputs.py,MIT — author-controlled code/configuration
+analysis/cp07/environment.json,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+analysis/cp07/replay_tables.py,MIT — author-controlled code/configuration
+analysis/cp07/replay_text.py,MIT — author-controlled code/configuration
+analysis/figure_data.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+analysis/rebuild_figures_1_2.py,MIT — author-controlled code/configuration
+analysis/verify_replication_aggregates.py,MIT — author-controlled code/configuration
+analysis/verify_scores.py,MIT — author-controlled code/configuration
+code/layouts/bench_icdar.py,MIT — author-controlled code/configuration
+code/layouts/bench_layouts.py,MIT — author-controlled code/configuration
+code/layouts/bidmc_read.py,MIT — author-controlled code/configuration
+code/layouts/compare_results.py,MIT — author-controlled code/configuration
+code/layouts/finish_docs.py,MIT — author-controlled code/configuration
+code/layouts/make_docs.py,MIT — author-controlled code/configuration
+code/layouts/make_docs_fast.py,MIT — author-controlled code/configuration
+code/layouts/make_tables.py,MIT — author-controlled code/configuration
+code/layouts/merge_results.py,MIT — author-controlled code/configuration
+code/layouts/routed_rapidocr3.py,MIT — author-controlled code/configuration
+code/layouts/run_docling_batch.py,MIT — author-controlled code/configuration
+code/layouts/run_docling_engines.py,MIT — author-controlled code/configuration
+code/layouts/scan_tesseract_deskew.py,MIT — author-controlled code/configuration
+code/layouts/score_docling_bidmc.py,MIT — author-controlled code/configuration
+code/layouts/score_docling_engines.py,MIT — author-controlled code/configuration
+code/layouts/score_docling_icdar.py,MIT — author-controlled code/configuration
+code/layouts/score_docling_timenorm.py,MIT — author-controlled code/configuration
+code/layouts/score_real_scans.py,MIT — author-controlled code/configuration
+code/layouts/scoring_layouts.py,MIT — author-controlled code/configuration
+code/layouts/stats_layouts.py,MIT — author-controlled code/configuration
+code/layouts/stats_real_scans.py,MIT — author-controlled code/configuration
+code/layouts/tune_ocr.py,MIT — author-controlled code/configuration
+data/bidmc/README.md,CC-BY-4.0 for original explanatory text only; retain third-party notices
+data/bidmc/SHA256_EXPECTED.json,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
+data/bidmc/acquire_bidmc.py,MIT — author-controlled code/configuration
+data/icdar2013/README.md,CC-BY-4.0 for original explanatory text only; retain third-party notices
+data/icdar2013/download_icdar2013.py,MIT — author-controlled code/configuration
+replication/cp32_digital_regeneration_summary.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+replication/stage_2B_aggregate_comparison.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+replication/stage_2C_aggregate_comparison.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+replication/stage_2D_aggregate_comparison.csv,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+replication/supplement_aggregates.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+requirements-docling.txt,MIT — author-controlled code/configuration
+requirements.txt,MIT — author-controlled code/configuration
+results/icdar2013/docling_icdar_scored.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/icdar2013/icdar_results.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/bidmc_results.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/docling_bidmc_scored.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/docling_engines/scores_easyocr.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/docling_engines/scores_rapidocr.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/docling_engines/scores_timenorm/default.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/docling_engines/scores_timenorm/easyocr.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/docling_engines/scores_timenorm/rapidocr.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/real_scans.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/routed_rapidocr3.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/routed_rapidocr3_deskew.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/scan_tesseract_deskew.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/stats_clustered.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/stats_real_scans.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/summary_tables.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+results/layouts/tune_ocr.json,CC-BY-4.0 — author-controlled evaluation metrics; no third-party source rights
+verify_candidate.py,MIT — author-controlled code/configuration

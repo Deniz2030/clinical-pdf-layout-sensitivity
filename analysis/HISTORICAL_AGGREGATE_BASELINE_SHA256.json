@@ -1,0 +1,12 @@
+{
+  "layouts/docling_engines/scores_timenorm/default.json": "1285f644327c2aa430efa68112d120287a07a071a80fc44101df7994c5c2cffd",
+  "layouts/docling_engines/scores_timenorm/easyocr.json": "1c8bda96c2fb32442c5bf02e0794a16cc42e80ef6c07cd735da8f548872b570c",
+  "layouts/docling_engines/scores_timenorm/rapidocr.json": "1285f644327c2aa430efa68112d120287a07a071a80fc44101df7994c5c2cffd",
+  "layouts/routed_rapidocr3.json": "b6339c3992c19604ccfef700245d633cf42819454fa6787202c645badac24ca0",
+  "layouts/routed_rapidocr3_deskew.json": "bfb14ae4acfd921b4f24083c017838a848bf66f9feb6371322d9affd03e74f2e",
+  "layouts/scan_tesseract_deskew.json": "5b5b2880a3b2a503d26f1f5d0d2a4ac621331ada56f728f746fb19487e4774bc",
+  "layouts/stats_clustered.json": "f14063450ef9b3805aca1128ae9f9d37c17765738e00b2d6445c3b4c49bc0150",
+  "layouts/stats_real_scans.json": "d99f74ee3c30334c21480b0e9841e72d1724b6d97b0c0210a3554a33f9ffc08c",
+  "layouts/summary_tables.json": "3112945c0cd878c01afe53777fe0c40781349a98547ca1e15174c2c4e1cda7c2",
+  "layouts/tune_ocr.json": "c16d8e1a97286d56854a947740d398649984306555209e7577e71b43b2415abb"
+}

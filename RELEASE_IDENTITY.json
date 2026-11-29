@@ -1,0 +1,16 @@
+{
+  "manuscript": "V31 HOLD (pre-submission version at preparation)",
+  "title": "Layout Sensitivity of Clinical Trend Report Table Extraction: Controlled Evaluation of PDF Parsers, OCR and Routed Pipelines",
+  "journal": "Electronics",
+  "special_issue": "Artificial Intelligence Methods for Biomedical Data Processing, 2nd Edition",
+  "special_issue_url": "https://www.mdpi.com/journal/electronics/special_issues/7RV59095EA",
+  "manuscript_sha256": "18e652965bed0413220228b0875276e3686806fdcccba397295c2c0f7a8c9e3b",
+  "scientific_payload_predecessor": "27.2",
+  "licences": {
+    "author_controlled_code": "MIT",
+    "author_controlled_numerical_results": "CC-BY-4.0"
+  },
+  "version": "27.3",
+  "repository_identifiers": "Assigned by hosting services; not embedded at preparation.",
+  "change_scope": "Documentation only: data-access contact (first author) and attribution note (DATA_ACCESS.md); no change to scientific code or numerical files."
+}

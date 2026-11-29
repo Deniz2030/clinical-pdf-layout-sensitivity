@@ -1,0 +1,3 @@
+# Original numerical evaluation results
+
+Author-controlled numerical performance records, aggregate analyses and their associated explanatory documentation are available under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ (legal text: https://creativecommons.org/licenses/by/4.0/legalcode). Attribute the companion materials and their creators, identify changes, and retain applicable source attribution. This does not license the BIDMC source database, ICDAR materials, third-party software or model weights. The original licence notice is preserved as historical evidence; the scope here is limited to the actual distributed author-controlled files.

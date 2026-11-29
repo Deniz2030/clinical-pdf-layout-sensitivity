@@ -1,0 +1,21 @@
+{
+  "scope": "Changed-environment digital document regeneration, not new OCR inference",
+  "source_files_verified_cp31": 20,
+  "document_reference_pairs": 70,
+  "generated_reference_fields_matching_archive": 70,
+  "main_docx_xml_matching_archive": 70,
+  "all_internal_docx_members_matching_archive": 60,
+  "hybrid_documents_header_image_bytes_differ": 10,
+  "prior_unmodified_generator_internal_member_matches": 17,
+  "pdf_page_counts_matching_archive": 70,
+  "pdf_normalized_token_multisets_matching_archive": 70,
+  "pdf_pixel_or_byte_identity": "not established",
+  "simulated_scan_generation": "not performed; img2pdf unavailable",
+  "physical_scan_access": "pending",
+  "environment": {
+    "python-docx": "1.2.0",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "Pillow": "12.3.0"
+  }
+}
