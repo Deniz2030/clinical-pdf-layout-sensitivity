@@ -1,5 +1,4 @@
 path,licence_scope
-.gitignore,MIT — author-controlled code/configuration
 CITATION.cff,"Notice, factual metadata or identifiers — retain attribution; no upstream relicensing"
 DATA_ACCESS.md,CC-BY-4.0 for original explanatory text only; retain third-party notices
 FILE_LICENSE_SCOPE.csv,Factual licence inventory

@@ -1,19 +1,15 @@
 {
-  ".gitignore": {
-    "bytes": 414,
-    "sha256": "f76d1aa60395667732b532fc534ef9a724c695e00d3f0e871c3b61cb74700315"
-  },
   "CITATION.cff": {
-    "bytes": 561,
-    "sha256": "18b705ec2c8e656c7583b230f6d6614322c6215be539695bf69b687113501abd"
+    "bytes": 563,
+    "sha256": "8c8104decac4ccb755e7f6cacf55d704dff0427f5d1b09e2ba3e60c19aef5ca2"
   },
   "DATA_ACCESS.md": {
-    "bytes": 2228,
-    "sha256": "3747d9cbc716243e26b5ca3215ba16f912b5780cbebc835d86f9d28081f73e7c"
+    "bytes": 2239,
+    "sha256": "2d5198c24587700c467fb37ece40aeaaf0cb6e924295d8e68524595e575359a5"
   },
   "FILE_LICENSE_SCOPE.csv": {
-    "bytes": 7607,
-    "sha256": "42ece9fc2bc448078591adc8daaf3c361833fc54a82af81b6e020e13564cf9ca"
+    "bytes": 7551,
+    "sha256": "51e09efdae6af9fee5d5052954da5decb9003d8ced2a1f3cf0d461f89a07b503"
   },
   "LICENSE-CODE.txt": {
     "bytes": 1172,
@@ -32,16 +28,16 @@
     "sha256": "844f0c6113c00f5de8dde64c2273ac526fae20e58e71626e79a29d66095bfb7d"
   },
   "README.md": {
-    "bytes": 8446,
-    "sha256": "6bc4255ff68e09782a251464b2fc814658eb3582a2c1bcb01c90cce8fe3e9e13"
+    "bytes": 8827,
+    "sha256": "80c807bd4d8632ec6724d152cca078c07c9f38a02e19894fd17af5f0acbb5269"
   },
   "RELEASE_IDENTITY.json": {
-    "bytes": 951,
-    "sha256": "27dd2d789d78a6bb7ada1e14e1e509cffe0a15407951716b596e7ae7bd4c4c93"
+    "bytes": 1191,
+    "sha256": "b462419c0a4cb3eef19a19500750bd4db874c398e2ff1dcb80a75485b91d5422"
   },
   "REPRODUCE.md": {
-    "bytes": 6710,
-    "sha256": "43a26b44c856ad8fb323df8f186cefa5be368a761a0a8d2a06cf5edb471ce022"
+    "bytes": 6810,
+    "sha256": "54b68b6011b80df08cdfdd40c30e1892e6a56491747603961ec526b79f598c79"
   },
   "THIRD_PARTY_NOTICES.md": {
     "bytes": 2437,

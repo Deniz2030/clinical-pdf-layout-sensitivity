@@ -34,3 +34,6 @@ CP40: author approval of the controlled-access procedure has been reported. Requ
 
 ## Companion 27.3
 Data requests are handled by the first author (see DATA_ACCESS.md). No change to code or numerical files.
+
+## Companion 27.3.1
+Release correction only (see README.md). No change to code or numerical files.

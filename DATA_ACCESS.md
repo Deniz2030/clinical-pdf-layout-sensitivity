@@ -12,9 +12,9 @@ replication aggregates (MIT for code, CC BY 4.0 for author-controlled numerical 
 | The 30 printed and rescanned reports (with their documentation) | Available on reasonable request. They cannot be regenerated exactly. |
 
 **How to request**
-1. **Zenodo (preferred):** open the restricted-access record [ZENODO_RESTRICTED_RECORD_URL] and click **"Request access"**.
+1. **Zenodo (preferred):** open the restricted-access record https://doi.org/10.5281/zenodo.24651326 and click **"Request access"**.
    After approval, Zenodo provides the download link.
-2. **E-mail:** [request the data by e-mail](mailto:cdeniz@adu.edu.tr?subject=Data%20request%3A%20clinical%20trend%20report%20scans%20(companion%20v27.3)) — Coşkun Deniz (first author), cdeniz@adu.edu.tr.
+2. **E-mail:** [request the data by e-mail](mailto:cdeniz@adu.edu.tr?subject=Data%20request%3A%20clinical%20trend%20report%20scans%20(companion%20v27.3.1)) — Coşkun Deniz (first author), cdeniz@adu.edu.tr.
 
 Please state your name, affiliation and intended use.
 

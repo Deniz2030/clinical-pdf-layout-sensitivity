@@ -1,16 +1,18 @@
 {
-  "manuscript": "V31 HOLD (pre-submission version at preparation)",
+  "manuscript": "Submission version (Electronics)",
   "title": "Layout Sensitivity of Clinical Trend Report Table Extraction: Controlled Evaluation of PDF Parsers, OCR and Routed Pipelines",
   "journal": "Electronics",
   "special_issue": "Artificial Intelligence Methods for Biomedical Data Processing, 2nd Edition",
   "special_issue_url": "https://www.mdpi.com/journal/electronics/special_issues/7RV59095EA",
-  "manuscript_sha256": "18e652965bed0413220228b0875276e3686806fdcccba397295c2c0f7a8c9e3b",
+  "manuscript_sha256": null,
   "scientific_payload_predecessor": "27.2",
   "licences": {
     "author_controlled_code": "MIT",
     "author_controlled_numerical_results": "CC-BY-4.0"
   },
-  "version": "27.3",
+  "version": "27.3.1",
   "repository_identifiers": "Assigned by hosting services; not embedded at preparation.",
-  "change_scope": "Documentation only: data-access contact (first author) and attribution note (DATA_ACCESS.md); no change to scientific code or numerical files."
+  "change_scope": "Release correction: the v27.3 GitHub release was created from an earlier commit. 27.3.1 contains the final documentation (data-access contact, attribution note in DATA_ACCESS.md, link to the restricted-access Zenodo record of the scans). No change to scientific code or numerical files.",
+  "manuscript_note": "The manuscript cites this archive's DOI, so its digest is not embedded here.",
+  "restricted_data_record": "https://doi.org/10.5281/zenodo.24651326"
 }

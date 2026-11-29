@@ -1,15 +1,15 @@
 # Layout Sensitivity of Clinical Trend Report Table Extraction
 
-**Companion materials — version 27.3**
+**Companion materials — version 27.3.1**
 
-Coşkun Deniz, Yılmaz Kılıçaslan (sole corresponding author), Mohamed Kurdi. Prepared to accompany manuscript V31, targeting Electronics. Cite the actual version-specific repository record when available.
+Coşkun Deniz, Yılmaz Kılıçaslan (sole corresponding author), Mohamed Kurdi. Prepared to accompany the manuscript submitted to Electronics. Cite the actual version-specific repository record when available.
 
 This archive contains original extraction/scoring code, archived numerical scores, plotting code and fresh aggregate comparison records. The historical and fresh records are kept separate. It excludes the raw ICDAR PDFs, images, annotations and extracted contents; clinical documents, reference values, native outputs and model weights are also excluded. The code is intended to be used with privately acquired inputs. No clinical or third-party source file should be committed or uploaded. See THIRD_PARTY_NOTICES.md and REPRODUCE.md.
 
 ## Data access
 Code and numerical results are in this archive. The generated reports, reference records and the 30 printed and rescanned
-reports are available on request: **[Request access on Zenodo]([ZENODO_RESTRICTED_RECORD_URL])** or
-**[request by e-mail](mailto:cdeniz@adu.edu.tr?subject=Data%20request%3A%20clinical%20trend%20report%20scans%20(companion%20v27.3))**. ICDAR 2013 documents are not redistributed. Details and the required attribution: DATA_ACCESS.md.
+reports are available on request: **[Request access on Zenodo](https://doi.org/10.5281/zenodo.24651326)** or
+**[request by e-mail](mailto:cdeniz@adu.edu.tr?subject=Data%20request%3A%20clinical%20trend%20report%20scans%20(companion%20v27.3.1))**. ICDAR 2013 documents are not redistributed. Details and the required attribution: DATA_ACCESS.md.
 
 ## Results and verification scope
 - Stage 2A: on ten L3 reports, PyMuPDF 2.1/MuPDF 1.28.6 recovered 528/600 values and two tables per document; PyMuPDF 1.26.7/MuPDF 1.26.12 recovered none. All 20 BIDMC source files matched published SHA-256 values; reference reconstruction matched 54,000 measurement slots, 13,500 timestamps and 1,440 summary entries, not regenerated PDF bytes.
@@ -63,3 +63,6 @@ Requests for the generated reports, reference records and the 30 printed and res
 author, Coşkun Deniz (cdeniz@adu.edu.tr); see DATA_ACCESS.md, which also states the attribution required when using shared
 files. The ICDAR 2013 documents are not redistributed and are obtained from the maintainers' source. Scientific code,
 numerical evaluation files and plotting data are unchanged from 27.2.
+
+## Companion 27.3.1 — release correction
+The GitHub release v27.3 was created from an earlier commit and does not contain the final 27.3 documentation files, so its file manifest does not match. Version 27.3.1 is the corrected release and the version cited in the manuscript. Scientific code, numerical evaluation files and plotting data are unchanged from 27.2.
