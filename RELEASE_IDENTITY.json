@@ -1,18 +1,15 @@
 {
-  "manuscript": "Submission version (Electronics)",
+  "manuscript": "Journal submission version",
   "title": "Layout Sensitivity of Clinical Trend Report Table Extraction: Controlled Evaluation of PDF Parsers, OCR and Routed Pipelines",
-  "journal": "Electronics",
-  "special_issue": "Artificial Intelligence Methods for Biomedical Data Processing, 2nd Edition",
-  "special_issue_url": "https://www.mdpi.com/journal/electronics/special_issues/7RV59095EA",
   "manuscript_sha256": null,
   "scientific_payload_predecessor": "27.2",
   "licences": {
     "author_controlled_code": "MIT",
     "author_controlled_numerical_results": "CC-BY-4.0"
   },
-  "version": "27.3.2",
+  "version": "27.3.3",
   "repository_identifiers": "Assigned by hosting services; not embedded at preparation.",
-  "change_scope": "Adds verification/section_4_6/: score-level records, scripts and hashes supporting the Section 4.6 verification results, recovered from the original research checkpoints and checked against this package. No change to scientific code or numerical files outside that folder.",
+  "change_scope": "Journal-neutral metadata after the authors withdrew the earlier journal submission; the manuscript is being submitted to another journal. No change to code, numerical results or verification records (verification/section_4_6/ as in 27.3.2).",
   "manuscript_note": "The manuscript cites this archive's DOI, so its digest is not embedded here.",
   "restricted_data_record": "https://doi.org/10.5281/zenodo.24651326",
   "concept_doi": "https://doi.org/10.5281/zenodo.24656873"

@@ -1,11 +1,11 @@
 {
   "CITATION.cff": {
     "bytes": 563,
-    "sha256": "dbe3588c7d990fb280d1ca7ea8b0be519116ac94fa378d66e15b5f3d5b3efaf7"
+    "sha256": "6c0d42be87ffff57502a971d30e640f33a60003e39292ef7d4553243bb25e93f"
   },
   "DATA_ACCESS.md": {
     "bytes": 2239,
-    "sha256": "567d05f7efd0b83e4087fcbe5ff5b34f8e3fb7681ea18c609190263a430e4167"
+    "sha256": "6790b38b429c546cdd0bc949aeb401ad104cca1b832f8080a561fb21b0214775"
   },
   "FILE_LICENSE_SCOPE.csv": {
     "bytes": 11142,
@@ -28,16 +28,16 @@
     "sha256": "844f0c6113c00f5de8dde64c2273ac526fae20e58e71626e79a29d66095bfb7d"
   },
   "README.md": {
-    "bytes": 9731,
-    "sha256": "182e475d3a53a397b0b271109c849a2ea6fbab4416c93620d95a1bb27fa504a2"
+    "bytes": 10124,
+    "sha256": "99668e0574a463334765cb072883a593f397ad21ef877af7a53bd1ec7bf9feab"
   },
   "RELEASE_IDENTITY.json": {
-    "bytes": 1237,
-    "sha256": "2f66c32f5f01582ed8da2a0a106f3e4cec373604dbb0e6d6c5dfada41b4a9f84"
+    "bytes": 980,
+    "sha256": "158733a3d22b15e3ae1080fad833198b2e2b481559dad8971436453cbbd848e0"
   },
   "REPRODUCE.md": {
-    "bytes": 7241,
-    "sha256": "c6c915713287e10bffad381d0dea7d794386f36f318443463225976a2d2a12dc"
+    "bytes": 7331,
+    "sha256": "2129bf48cf00d6a4f731f820ef7f38b47b6e1579b6d699d3d7ff272b05f42aba"
   },
   "THIRD_PARTY_NOTICES.md": {
     "bytes": 2437,
